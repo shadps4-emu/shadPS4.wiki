@@ -105,21 +105,21 @@ This table matches the id of File Table with filename
 | 0x0402 | nptitle.dat                |
 | 0x0403 | npbind.dat                 |
 | 0x0409 | psreserved.dat             |
-| 0x1000 | param.sfo                  |
-| 0x1001 | playgo-chunk.dat           |
-| 0x1002 | playgo-chunk.sha           |
-| 0x1003 | playgo-manifest.xml        |
-| 0x1004 | pronunciation.xml          |
-| 0x1005 | pronunciation.sig          |
-| 0x1006 | pic1.png                   |
+| 0x1000 | param.sfo                  | contains information critical to the app / game
+| 0x1001 | playgo-chunk.dat           | contains data regarding playgo
+| 0x1002 | playgo-chunk.sha           | contains hash of playgo
+| 0x1003 | playgo-manifest.xml        | contains manifest for playgo
+| 0x1004 | pronunciation.xml          | contains word definitions for PS4's voice recognition software
+| 0x1005 | pronunciation.sig          | signature of definition file
+| 0x1006 | pic1.png                   | large game preview icon
 | 0x1007 | pubtoolinfo.dat            |
 | 0x100B | shareparam.json            |
 | 0x100C | shareoverlayimage.png      |
 | 0x100E | shareprivacyguardimage.png |
-| 0x1200 | icon0.png                  |
-| 0x1220 | pic0.png                   |
+| 0x1200 | icon0.png                  | small icon
+| 0x1220 | pic0.png                   | small game preview icon
 | 0x1240 | snd0.at9                   |
 | 0x1280 | icon0.dds                  |
 | 0x12A0 | pic0.dds                   |
-| 0x12C0 | pic1.dds                   |
+| 0x12C0 | pic1.dds                   | 
 | 0x1400 | trophy/trophy00.trp        |
