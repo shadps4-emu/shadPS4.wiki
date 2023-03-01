@@ -103,7 +103,7 @@ This table matches the id of File Table with filename
 | 0x0400 | license.dat                |
 | 0x0401 | license.info               |
 | 0x0402 | nptitle.dat                |
-| 0x0403 | npbind.dat                 | Contains NPCommID id and some other info (???)
+| 0x0403 | npbind.dat                 | Contains NPCommID and some other info (???)
 | 0x0409 | psreserved.dat             |
 | 0x1000 | param.sfo                  | contains information critical to the app / game
 | 0x1001 | playgo-chunk.dat           | contains data regarding playgo
