@@ -36,4 +36,3 @@ Information about ps4 modules
  SCE_SYSTEM_PARAM_LANG_THAI          |27| Thai
  SCE_SYSTEM_PARAM_LANG_VIETNAMESE    |28| Vietnamese
  SCE_SYSTEM_PARAM_LANG_INDONESIAN    |29| Indonesian
- SCE_SYSTEM_PARAM_LANG_UKRAINIAN     |30| Ukrainian **(not verified)**
