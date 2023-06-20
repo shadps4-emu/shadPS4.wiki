@@ -68,7 +68,7 @@ First 4.096 bytes (0x1000) are the PKG Header. PKG header appears to be in Big E
 
 | Name      | Value     | Description
 | --------- | --------- | ----------- 
-| UNKNOWN   | 0x00000001|
+| UNKNOWN   | 0x01      |
 | VER_1     | 0x01000000|
 | VER_2     | 0x02000000|
 | INTERNAL  | 0x40000000|
