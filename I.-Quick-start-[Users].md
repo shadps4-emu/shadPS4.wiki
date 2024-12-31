@@ -84,4 +84,4 @@ The emulator is now started. Now you want to install your first PKG (games).
 ## 4. Configure the emulator
 Congratulations, your emulator is now running with your first games !
 <br />Now you can start to configure it
-Follow [**this link**](https://github.com/Xphalnos/shadPS4-Wiki/wiki/II.-Setting-up-shadPS4-%5BUsers%5D) to learn how to set up shadPS4.
+<br />Follow [**this link**](https://github.com/Xphalnos/shadPS4-Wiki/wiki/II.-Setting-up-shadPS4-%5BUsers%5D) to learn how to set up shadPS4.
