@@ -3,7 +3,7 @@
 ### For Users
 * [**I. Quick start [Users]**](https://github.com/shadps4-emu/shadPS4/wiki/I.-Quick-start-%5BUsers%5D) 
 * [**II. Setting up shadPS4 [Users]**](https://github.com/shadps4-emu/shadPS4/wiki/II.-Setting-up-shadPS4-%5BUsers%5D)
-* [**III. Advanced settings [Users]**](https://github.com/shadps4-emu/shadPS4/wiki/III.-Advanced-settings-%5BUsers%5D) _(WIP 30%)_
+* [**III. Guide of＜Critical＞log [Users]**](https://github.com/shadps4-emu/shadPS4/wiki/III.-Guide-of%EF%BC%9CCritical%EF%BC%9Elog)
 * [**IV. Helping development [Users]**](https://github.com/shadps4-emu/shadPS4/wiki/IV.-Helping-development-%5BUsers%5D) _(WIP 60%)_
 * [**V. FAQ**](https://github.com/shadps4-emu/shadPS4/wiki/V.-FAQ) _(WIP 30%)_
 
