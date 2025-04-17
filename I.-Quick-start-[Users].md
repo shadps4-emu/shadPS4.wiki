@@ -99,9 +99,9 @@ For some of the modules, it is necessary to process them in **LLE**. For others,
 
 | Modules                 | Modules                 | Modules                 | Modules                 |  
 |-------------------------|-------------------------|-------------------------|-------------------------|  
-| libSceCesCs.sprx        | libSceDiscMap.sprx      | libSceFont.sprx         | libSceFontFt.sprx       |  
-| libSceFreeTypeOt.sprx   | libSceJson.sprx         | libSceJson2.sprx        | libSceLibcInternal.sprx |  
-| libSceNgs2.sprx         | libSceRtc.sprx          | libSceUlt.sprx          |                         |  
+| libSceCesCs.sprx        | libSceFont.sprx         | libSceFontFt.sprx       | libSceFreeTypeOt.sprx   | 
+| libSceJson.sprx         | libSceJson2.sprx        | libSceLibcInternal.sprx | libSceNgs2.sprx         |
+| libSceRtc.sprx          | libSceUlt.sprx          |                         |                         |
 
 </div>
 
