@@ -12,7 +12,11 @@
 
 Ensure your system meets the following requirements:
 
-- **Processor:** ≥ 4 cores/6 threads, >2.5Ghz, Support **AVX2 extension** or **Rosetta 2** on ARM
+- **Processor:** 
+  - ≥ 4 cores/6 threads
+  - \>2.5Ghz
+  - AVX2 support (not a hard requirement, but strongly recommended for good performance)
+  - **Rosetta 2** on ARM
 - **RAM:** At least 8GB (16GB recommended).
 - **Graphics:** Vulkan1.3-compatible graphics card.
 - **OS:** Windows 10/11, Linux, or macOS 14 (64-bit).
