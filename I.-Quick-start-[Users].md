@@ -128,4 +128,4 @@ To dump your system modules, enable an FTP Server on your PS4, open an FTP Clien
 
 ## 5. Configure the emulator
 Congratulations, your emulator has all the files needed to run your games!
-<br />You can now start to configure the emulator settings [**here**](https://github.com/shadps4/shadPS4/wiki/II.-Setting-up-shadPS4-%5BUsers%5D).
+<br />You can now start to configure the emulator settings [**here**](https://github.com/shadps4-emu/shadPS4/wiki/II.-Setting-up-shadPS4-%5BUsers%5D).
