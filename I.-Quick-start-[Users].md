@@ -73,14 +73,14 @@ Before proceeding, ensure your drivers are up to date:
 **For Windows:**
 1. First, you will need **Microsoft Visual C++ 2022** to run it. 
    - Download it from here: **https://aka.ms/vs/17/release/vc_redist.x64.exe** and install it before next step
-2. Open the folder newly extracted and run shadPS4.exe.
+2. Open the extracted folder and run shadPS4.exe.
 
 **For Linux:**
-1. Open the folder newly extracted.
+1. Open the extracted folder.
 2. Start `Shadps4-qt.AppImage`.
 
 **For macOS:**
-1. Open the folder newly extracted.
+1. Open the extracted folder.
 2. A window should pop up with the text `shadps4 Not Opened`, tap on `Done`.
 3. Navigate to the Apple icon on the top left of your screen and tap on it. In the newly appeared menu there is an option called `System Settings`, tap on it.
 4. After the `System Settings` application has been opened, navigate to the `Privacy & Security` tab and scroll down in the new opened tab till you see the message `shadps4 was blocked to protect your Mac`
