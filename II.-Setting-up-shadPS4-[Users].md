@@ -76,7 +76,7 @@ Check <code>Display Compatibility Data</code>. You can also check <code>Update c
 ### Emulator
 * **Settings > General TAB > Emulator**: 
   * **Enable fullscreen**: It will automatically put your game on full-screen mode
-  * **Eneble Separate Update folder**: With this setting, you can separate the basic 1.0 game from its updates. In this way, you can test the game in 2 different versions without the update overwriting the original version.
+  * **Enable Separate Update folder**: With this setting, you can separate the basic 1.0 game from its updates. In this way, you can test the game in 2 different versions without the update overwriting the original version.
   * **Show splash**: We advise you to leave unchecked. This will display an image of the game when it is launched.
   * **Enable Rich Discord presence**:
 <br /><img width="205" alt="image" src="https://github.com/user-attachments/assets/a72b6b9d-fb36-4366-8476-04a91c096e2c" />
@@ -97,7 +97,7 @@ Check <code>Display Compatibility Data</code>. You can also check <code>Update c
 -----
 
 ## GPU and Window size
-* **Settings > Graphics TAB**: You can choose which GPU to use if you have more than one. This is the case, for example, with IGPU + GPU combos. We advise you to use the GPU and not the iGPU or leave it to automatic.
+* **Settings > Graphics TAB**: You can choose which GPU to use if you have more than one. This is the case, for example, with iGPU + GPU combos. We advise you to use the GPU and not the iGPU or leave it to automatic.
 <br />You can also change the window size, this won't affect the game's resolution, also if you play in full screen it won't change anything.
 <br /><img width="458" alt="image" src="https://github.com/user-attachments/assets/168793fc-cc01-4fc7-bcc9-ba35eff7432c" />
 * **Settings > Graphics TAB > vBlank Divider**: Please do not change these settings unless you know what you are doing.
