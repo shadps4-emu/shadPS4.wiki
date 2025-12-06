@@ -69,7 +69,7 @@ Before proceeding, ensure your drivers are up to date:
 **For Windows:**
 1. First, you will need **Microsoft Visual C++ 2022** to run it. 
    - Download it from here: **https://aka.ms/vs/17/release/vc_redist.x64.exe** and install it before next step
-2. Open the extracted folder and run shadPS4QtLauncher.exe.
+2. Open the extracted folder and run `shadPS4QtLauncher.exe`.
 
 **For Linux:**
 1. Open the extracted folder.
