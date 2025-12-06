@@ -146,7 +146,7 @@ To dump your firmware modules:
    - Credits to https://github.com/red-prig for creating this tool.
    - This tool is designed for Windows. Linux users can use Wine to open this program, but there isn't a native option for Mac users yet.
 3. Drag your dumped `SceShellCore.elf` onto `tropy_key_export.exe`, a command prompt window will appear showing the trophy key.
-4. Enter the trophy key into your shadPS4 settings, or directly into your shadPS4 config.toml.
+4. Enter the trophy key into your shadPS4 settings, or directly into your shadPS4 `config.toml`.
 
 Once these steps are completed, shadPS4 will unlock trophies as you play.
 
