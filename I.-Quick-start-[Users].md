@@ -81,7 +81,7 @@ Before proceeding, ensure your drivers are up to date:
 3. Navigate to the Apple icon on the top left of your screen and tap on it. In the newly appeared menu there is an option called `System Settings`, tap on it.
 4. After the `System Settings` application has been opened, navigate to the `Privacy & Security` tab and scroll down in the new opened tab till you see the message `shadPS4QtLauncher was blocked to protect your Mac`
 5. On the right side of the message, there is a button called `Open Anyway`, tap on it.
-6. A new window should pop up which says `Open shadPS4QtLauncher? `, tap on the `Open Anyway` button and enter your password or use your fingerprint to confirm.
+6. A new window should pop up which says `Open shadPS4QtLauncher?`, tap on the `Open Anyway` button and enter your password or use your fingerprint to confirm.
 ---
 
 ## 3. Install games and related content
