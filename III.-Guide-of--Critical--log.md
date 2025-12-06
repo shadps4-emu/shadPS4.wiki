@@ -1,5 +1,5 @@
-# Explanation of ＜Critical＞ ?
-A**＜Critical＞**error in shadPS4 is a major failure that prevents a game from running. These errors happen when shadPS4 cannot properly emulate essential game functions, causing crashes or freezes. Until the issue is fixed, the game cannot be launched or played.
+# Explanation of <Critical> ?
+A**<Critical>**error in shadPS4 is a major failure that prevents a game from running. These errors happen when shadPS4 cannot properly emulate essential game functions, causing crashes or freezes. Until the issue is fixed, the game cannot be launched or played.
 
 ***
 
