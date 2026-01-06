@@ -84,7 +84,7 @@ Before proceeding, ensure your drivers are up to date:
 
 ### 2.2 Download any emulator version
 
-You may use either a **Stable** or the latest **Nightly**(Pre-release) version of shadPS4.
+You may use either a **Stable** or the latest **Nightly(Pre-release)** version of shadPS4.
 1. Open `shadPS4QtLauncher`.
 2. Click on `Version manager` at the top right of the window.
    - (Optional) Click on the `Refresh List` button on the right side of the `Version Manager` window to make sure all current Stable and Nightly versions are up-to-date.
