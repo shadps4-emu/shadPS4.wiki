@@ -49,12 +49,12 @@ Before proceeding, ensure your drivers are up to date:
 
 ---
 
-## 2. Installation
+## 2. Installing shadPS4
 
 ### 2.1 Download shadPS4QtLauncher
 
 > [!TIP]
-> This guide is written around the shadPS4 QtLauncher, which provides a GUI for using shadPS4 and can be downloaded here https://github.com/shadps4-emu/shadps4-qtlauncher/releases
+> This guide is written around the shadPS4 QtLauncher, which provides a GUI for using shadPS4 and can be downloaded here https://github.com/shadps4-emu/shadps4-qtlauncher/releases.
 <br /> The releases at https://github.com/shadps4-emu/shadPS4/releases work as a command-line tool, which more experienced users may prefer.
 
 1. Follow this link: **https://github.com/shadps4-emu/shadps4-qtlauncher/releases**
@@ -68,7 +68,7 @@ Before proceeding, ensure your drivers are up to date:
 
 **For Windows:**
 1. First, you will need **Microsoft Visual C++ 2022** to run it. 
-   - Download it from here: **https://aka.ms/vs/17/release/vc_redist.x64.exe** and install it before next step
+   - Download it from here: **https://aka.ms/vs/17/release/vc_redist.x64.exe** and install it before next step.
 2. Open the extracted folder and run `shadPS4QtLauncher.exe`.
 
 **For Linux:**
@@ -77,20 +77,20 @@ Before proceeding, ensure your drivers are up to date:
 
 **For macOS:**
 1. Open the extracted folder.
-2. A window should pop up with the text `shadPS4QtLauncher Not Opened`, tap on `Done`.
-3. Navigate to the Apple icon on the top left of your screen and tap on it. In the newly appeared menu there is an option called `System Settings`, tap on it.
-4. After the `System Settings` application has been opened, navigate to the `Privacy & Security` tab and scroll down in the new opened tab till you see the message `shadPS4QtLauncher was blocked to protect your Mac`
-5. On the right side of the message, there is a button called `Open Anyway`, tap on it.
-6. A new window should pop up which says `Open shadPS4QtLauncher?`, tap on the `Open Anyway` button and enter your password or use your fingerprint to confirm.
+2. A window should pop up with the text `shadPS4QtLauncher Not Opened`, click `Done`.
+3. Navigate to the Apple icon on the top left of your screen and click it. Click on the newly appeared menu option called `System Settings`.
+4. After the `System Settings` application has been opened, navigate to the `Privacy & Security` tab and scroll down in the new opened tab until you see the message `shadPS4QtLauncher was blocked to protect your Mac`.
+5. On the right side of the message, click `Open Anyway`.
+6. A new window should pop up which says `Open shadPS4QtLauncher?`, click the `Open Anyway` button and enter your password or use your fingerprint to confirm.
 ---
 
-## 3. Install games and related content
+## 3. Installing games and related content
 > [!CAUTION]
 > **Games, updates, and DLC are copyrighted content and must be dumped from your own copy of the game.**
 
 The emulator is now started. Now you want to install your first game(s).
 1. Use a dumper tool (app/payload) on your jailbroken PS4 to dump your game files. Most game dumpers come with instructions for using them.
-   - Itemzflow is a easy-to-use homebrew app you can install on your jailbroken PS4 for this, though many other solutions exist.
+   - Itemzflow is an easy-to-use homebrew app that allows game dumping, but any other similar tool should do just fine.
 2. Prepare your game dump by making sure the folder has the right name format: `CUSAxxxxx` (where `xxxxx` is the game's serial).
    - If you're using Itemzflow, your game folder will already have the correct name.
 3. Find the game installation directory provided on first boot. This can be found in the settings.
@@ -98,13 +98,13 @@ The emulator is now started. Now you want to install your first game(s).
 5. Once finished, the game should appear in the UI.
 
 The process for installing updates is the same:
-1. Prepare your dump of the game update by making sure the folder has the right name format: `CUSAxxxxx-patch`/`CUSAxxxxx-UPDATE`
+1. Prepare your dump of the game update by making sure the folder has the right name format: `CUSAxxxxx-patch`/`CUSAxxxxx-UPDATE`.
    - If you're using Itemzflow, your update folder will already have the correct name.
 2. Copy the game update to your game installation directory.
 3. Once finished, the game should show the installed update version in the UI.
 
 Installing DLC is slightly different:
-1. Navigate to your set additional content directory, this is something you set when first booting shadPS4.
+1. Navigate to your set additional content directory, that you set when first booting shadPS4.
    - For SDL users, you'll need to manually add an additional content path to the "addonInstallDir" setting in your `config.toml` file.
 2. Create a folder in your additional content directory, and give it the same name as your game folder from before.
 3. Copy your dumped DLCs to the folder you created.
@@ -131,7 +131,7 @@ Below is a list of currently used firmware modules:
 </div>
 
 To dump your firmware modules:
-1. Enable an FTP server on your PS4
+1. Enable an FTP server on your PS4.
 2. Open an FTP client on your computer (like FileZilla).
 3. Enter the IP Address and FTP server port into your FTP client.
 4. Once connected, navigate to ``/system/common/lib/`` on your PS4, and copy all the files you see into a folder on your device.
@@ -150,6 +150,6 @@ To dump your firmware modules:
 
 Once these steps are completed, shadPS4 will unlock trophies as you play.
 
-## 6. Configure the emulator
+## 6. Configuring the emulator
 Congratulations, your emulator has all the files needed to run your games!
 <br />You can now start to configure the emulator settings [**here**](https://github.com/shadps4-emu/shadPS4/wiki/II.-Setting-up-shadPS4-%5BUsers%5D).
