@@ -5,7 +5,6 @@
 > [!WARNING]
 > shadPS4 is still early in development. Many games do not work, and the few that do work usually face various emulation issues.
 <br /> You can view the official compatibility list at https://shadps4.net/compatibility/
----
 
 ## 1. Requirements
 
@@ -51,11 +50,11 @@ Before proceeding, ensure your drivers are up to date:
 
 ## 2. Installing shadPS4
 
-### 2.1 Download shadPS4QtLauncher
-
 > [!TIP]
 > This guide is written around the shadPS4 QtLauncher, which provides a GUI for using shadPS4 and can be downloaded here https://github.com/shadps4-emu/shadps4-qtlauncher/releases.
 <br /> The releases at https://github.com/shadps4-emu/shadPS4/releases work as a command-line tool, which more experienced users may prefer.
+
+### 2.1 Download shadPS4QtLauncher
 
 1. Follow this link: **https://github.com/shadps4-emu/shadps4-qtlauncher/releases**
 2. There you will see one release. In there, click on `⏵ Assets`, and find a file with your OS (`win64`, `linux`, `macos`) in the name. 
@@ -82,6 +81,19 @@ Before proceeding, ensure your drivers are up to date:
 4. After the `System Settings` application has been opened, navigate to the `Privacy & Security` tab and scroll down in the new opened tab until you see the message `shadPS4QtLauncher was blocked to protect your Mac`.
 5. On the right side of the message, click `Open Anyway`.
 6. A new window should pop up which says `Open shadPS4QtLauncher?`, click the `Open Anyway` button and enter your password or use your fingerprint to confirm.
+
+### 2.2 Download any emulator version
+
+You may use either a **Stable** or the latest **Nightly**(Pre-release) version of shadPS4.
+1. Open `shadPS4QtLauncher`.
+2. Click on `Version manager` at the top right of the window.
+   - (Optional) Click on the `Refresh List` button on the right side of the `Version Manager` window to make sure all current Stable and Nightly versions are up-to-date.
+3. Click on the emulator version you wish to use.
+4. Click `Yes`.
+5. Once the download finishes, click `OK`.
+6. Close the `Version Manager` window.
+   - If you download more than one emulator version, you can easily switch between them by clicking the version number on the top right of the window, above the `Version Manager` button.
+
 ---
 
 ## 3. Installing games and related content
