@@ -11,3 +11,4 @@
 
 * Improved sceAudioOut and SDL3 backend 
 * Implemented npWebApi library
+* Added sceAudioOutGetSystemState
