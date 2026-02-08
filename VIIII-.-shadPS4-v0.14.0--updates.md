@@ -5,6 +5,7 @@
 * Automatically add missing hotkeys to the global input config
 * Fixed in Settings:InternalScreenWidth would get internalScreenHeight instead of InternalScreenWidth
 * Kernel.Pthreads: Remove unreachable in posix_pthread_mutex_timedlock
+* Volume hotkey: show volume value, set game_specific arg correctly, clamp value
 
 ## Libraries
 
