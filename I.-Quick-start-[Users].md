@@ -163,6 +163,14 @@ To dump your firmware modules:
 
 Once these steps are completed, shadPS4 will unlock trophies as you play.
 
-## 6. Configuring the emulator
+## 6. Dumping firmware fonts
+1. Go to your shadPS4 settings, and set your shadPS4 fonts folder. (if left unset, the fonts folder will default to `{shadPS4 user folder}/fonts`
+2. Load your FTP setup from prior steps.
+3. Navigate to `/preinst/common/` on your PS4, copy the `font` folder in there into your shadPS4's fonts directory.
+4. Navigate to `/system/common/` on your PS4, copy the `font2` folder in there into your shadPS4's fonts directory.
+
+Once these steps are completed, your shadPS4's fonts directory should have a `font` and `font2` directory inside it, and games requiring these fonts will work better.
+
+## 7. Configuring the emulator
 Congratulations, your emulator has all the files needed to run your games!
 <br />You can now start to configure the emulator settings [**here**](https://github.com/shadps4-emu/shadPS4/wiki/II.-Setting-up-shadPS4-%5BUsers%5D).
