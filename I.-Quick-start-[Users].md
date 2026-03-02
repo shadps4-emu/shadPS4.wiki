@@ -144,7 +144,9 @@ Below is a list of currently used firmware modules:
 </div>
 
 To dump your firmware modules:
-1. Enable an FTP server on your PS4.
+1. Set up an FTP server on your PS4. This server needs to be capable of decrypting files, otherwise the files you dump will not work for emulation.
+   - For convenience, we recommend jailbreaking your PS4 with GoldHEN. GoldHEN comes with an FTP server that works for these steps.
+   - Some FTP payloads support a DECRYPT command you can send to enable decryption. You can use this with payloads like https://github.com/hippie68/ps4-ftp if GoldHEN is not an option.
 2. Open an FTP client on your computer (like FileZilla).
 3. Enter the IP Address and FTP server port into your FTP client.
 4. Once connected, navigate to ``/system/common/lib/`` on your PS4, and copy all the files you see into a folder on your device.
