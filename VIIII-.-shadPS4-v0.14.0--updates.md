@@ -1,4 +1,4 @@
-(last updated 28/02)
+(last updated 11/03)
 
 ## Core
 
@@ -17,10 +17,14 @@
 * Mount /data to <userdir>/data instead of <userdir>/data/gameid
 * Kernel.Event: Implement kqueue and kevent
 * IPC: Tweak LoadFigure and RemoveFigure
+* Improved signal emulutation
 
 ## Shader recompiler
 
 * Handle operand fields execlo and exechi for S_MOV
+* Fixed r128
+* Support 32 thread sharing mode
+* Implemented IMAGE_ATOMIC_CMPSWAP
 
 ## Libraries
 
@@ -38,6 +42,8 @@
 * Lib.Net: Proper resolver errors when isConnectedToNetwork is disabled
 * Lib.GnmDriver: Implement sceGnmDrawIndirectMulti
 * Lib.Net: Fix Windows-specific incorrect error in PosixSocket::Connect
+* SSL module returned an empty certificate data instead of no certs
+* SysModule HLE implementation
 
 
 ## GPU
@@ -45,4 +51,5 @@
 * Copy image handle 2d->3d copies and opossite now
 * Skipped guest/host marker parsing/calls when disabled
 * Added Relaxed,precise modes in readbacks
+* Force subgroup size to 64 when possible
 
