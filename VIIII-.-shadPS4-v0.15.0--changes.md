@@ -1,4 +1,3 @@
-(last updated 11/03)
 
 ## Core
 
