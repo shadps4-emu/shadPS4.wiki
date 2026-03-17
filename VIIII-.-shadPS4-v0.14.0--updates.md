@@ -18,6 +18,8 @@
 * Kernel.Event: Implement kqueue and kevent
 * IPC: Tweak LoadFigure and RemoveFigure
 * Improved signal emulutation
+* Fixed game arguments with CLI11
+* PSF: close file after encode
 
 ## Shader recompiler
 
@@ -44,6 +46,7 @@
 * Lib.Net: Fix Windows-specific incorrect error in PosixSocket::Connect
 * SSL module returned an empty certificate data instead of no certs
 * SysModule HLE implementation
+* Stub data for sceSslGetCaCerts
 
 
 ## GPU
