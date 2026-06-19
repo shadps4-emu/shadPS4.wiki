@@ -124,6 +124,18 @@ Installing DLC is slightly different:
 ---
 
 ## 4. Dumping firmware modules
+To dump your firmware modules:
+1. Set up an FTP server on your PS4. This server needs to be capable of decrypting files, otherwise the files you dump will not work for emulation.
+   - For convenience, we recommend jailbreaking your PS4 with GoldHEN. GoldHEN comes with an FTP server that works for these steps.
+   - Some FTP payloads support a DECRYPT command you can send to enable decryption. You can use this with payloads like https://github.com/hippie68/ps4-ftp if GoldHEN is not an option.
+2. Open an FTP client on your computer (like FileZilla).
+3. Enter the IP Address and FTP server port into your FTP client.
+4. Once connected, navigate to ``/system/common/lib/`` on your PS4, and copy all the files you see into a folder on your device.
+5. Once they're dumped you can place them in the shadPS4 ``sys_modules`` folder.
+   - You can find this folder by right clicking on a game, choosing `Open Folder -> Open Log Folder`, and backing out to the previous folder. There you should see the ``sys_modules`` folder.
+
+</div>
+
 shadPS4 can load some modules in:
 * `LLE mode`: Low Level Emulation: Using the firmware files of the console directly;
 * `HLE mode`: High Level Emulation: Providing a reimplementation for the original module in the emulator source code.
@@ -140,18 +152,6 @@ Below is a list of currently used firmware modules:
 | libSceFreeTypeOt.sprx    | libSceJpegDec.sprx       | libSceJpegEnc.sprx       | libSceJson.sprx          |
 | libSceJson2.sprx         | libSceLibcInternal.sprx  | libSceNgs2.sprx          | libScePngEnc.sprx        |
 | libSceRtc.sprx           | libSceSystemGesture.sprx | libSceUlt.sprx           |                          |
-
-</div>
-
-To dump your firmware modules:
-1. Set up an FTP server on your PS4. This server needs to be capable of decrypting files, otherwise the files you dump will not work for emulation.
-   - For convenience, we recommend jailbreaking your PS4 with GoldHEN. GoldHEN comes with an FTP server that works for these steps.
-   - Some FTP payloads support a DECRYPT command you can send to enable decryption. You can use this with payloads like https://github.com/hippie68/ps4-ftp if GoldHEN is not an option.
-2. Open an FTP client on your computer (like FileZilla).
-3. Enter the IP Address and FTP server port into your FTP client.
-4. Once connected, navigate to ``/system/common/lib/`` on your PS4, and copy all the files you see into a folder on your device.
-5. Once they're dumped you can place them in the shadPS4 ``sys_modules`` folder.
-   - You can find this folder by right clicking on a game, choosing `Open Folder -> Open Log Folder`, and backing out to the previous folder. There you should see the ``sys_modules`` folder.
 
 ---
 
