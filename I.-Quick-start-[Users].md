@@ -110,8 +110,9 @@ The emulator is now started. Now you want to install your first game(s).
 5. Once finished, the game should appear in the UI.
 
 The process for installing updates is the same:
-1. Prepare your dump of the game update by making sure the folder has the right name format: `CUSAxxxxx-patch`/`CUSAxxxxx-UPDATE`.
+1. Prepare your dump of the game update by making sure the folder has the right name format: `CUSAxxxxx-patch`.
    - If you're using Itemzflow, your update folder will already have the correct name.
+   - If you're using ftpdump, the base game folder wil have `-app` appended to it, once you remove that, it will work with the emulator.
 2. Copy the game update to your game installation directory.
 3. Once finished, the game should show the installed update version in the UI.
 
