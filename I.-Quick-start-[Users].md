@@ -103,22 +103,23 @@ You may use either a **Stable** or the latest **Nightly(Pre-release)** version o
 The emulator is now started. Now you want to install your first game(s).
 1. Use a dumper tool (app/payload) on your jailbroken PS4 to dump your game files. Most game dumpers come with instructions for using them.
    - Itemzflow is an easy-to-use homebrew app that allows game dumping, but any other similar tool should do just fine.
+   - ftpdump is another popular choice, which only needs an FTP server on the console in order to work, and will dump directly to your PC over FTP. If you choose this option, make sure to use Ethernet on your PS4, as WiFi will be very slow.
 2. Prepare your game dump by making sure the folder has the right name format: `CUSAxxxxx` (where `xxxxx` is the game's serial).
    - If you're using Itemzflow, your game folder will already have the correct name.
+   - If you're using ftpdump, the base game folder wil have `-app` appended to it, once you remove that, it will work with the emulator.
 3. Find the game installation directory provided on first boot. This can be found in the settings.
-4. Take your game dump and copy it to the game installation directory.
+4. Take your game dump and copy it to the game installation directory, or alternatively add the path you just dumped your game to as a game install path.
 5. Once finished, the game should appear in the UI.
 
 The process for installing updates is the same:
 1. Prepare your dump of the game update by making sure the folder has the right name format: `CUSAxxxxx-patch`.
-   - If you're using Itemzflow, your update folder will already have the correct name.
-   - If you're using ftpdump, the base game folder wil have `-app` appended to it, once you remove that, it will work with the emulator.
+   - If you're using Itemzflow or ftpdump, your update folder will already have the correct name.
 2. Copy the game update to your game installation directory.
 3. Once finished, the game should show the installed update version in the UI.
 
 Installing DLC is slightly different:
 1. Navigate to your set additional content directory, that you set when first booting shadPS4.
-   - For SDL users, you'll need to manually add an additional content path to the "addonInstallDir" setting in your `config.toml` file.
+   - For SDL users, you'll need to manually add an additional content path to the "addon_install_dir" setting in your `config.json` file.
 2. Create a folder in your additional content directory, and give it the same name as your game folder from before.
 3. Copy your dumped DLCs to the folder you created.
 4. Once finished, your installed DLC should appear ingame.
