@@ -17,7 +17,7 @@
 - A CPU supporting the x86-64-v3 baseline.
   - **Intel**: Haswell generation or newer
   - **AMD**: Excavator generation or newer
-  - **Apple**: Rosetta 2 on macOS 15.4 or newer
+  - **Apple**: M1 or newer with Rosetta 2
 
 #### GPU
 
@@ -30,7 +30,7 @@
 
 #### OS
 
-- At least Windows 10, Ubuntu 22.04, or macOS 15.4
+- At least Windows 10, Ubuntu 22.04, or macOS 26
 
 ### 1.2 Required Drivers
 
