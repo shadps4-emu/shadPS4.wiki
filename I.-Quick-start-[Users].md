@@ -122,7 +122,7 @@ Installing DLC is slightly different, based on whether it's a separate download,
 
 Separate download DLC:
 1. Navigate to your set additional content directory, that you set when first booting shadPS4.
-    - For SDL users, you'll need to manually add an additional content path to the "addonInstallDir" setting in your `config.toml` file.
+    - For SDL users, you'll need to manually add an additional content path to the "addon_install_dir" setting in your `config.json` file.
 2. Create a folder in your additional content directory, and give it the same name as your game folder from before.
 3. Copy your dumped DLCs to the folder you created.
 4. Once finished, your installed DLC should appear ingame.
