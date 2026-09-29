@@ -117,12 +117,25 @@ The process for installing updates is the same:
 2. Copy the game update to your game installation directory.
 3. Once finished, the game should show the installed update version in the UI.
 
-Installing DLC is slightly different:
+
+Installing DLC is slightly different, based on whether it's a separate download, or a license.
+
+Separate download DLC:
 1. Navigate to your set additional content directory, that you set when first booting shadPS4.
-   - For SDL users, you'll need to manually add an additional content path to the "addon_install_dir" setting in your `config.json` file.
+    - For SDL users, you'll need to manually add an additional content path to the "addonInstallDir" setting in your `config.toml` file.
 2. Create a folder in your additional content directory, and give it the same name as your game folder from before.
 3. Copy your dumped DLCs to the folder you created.
 4. Once finished, your installed DLC should appear ingame.
+
+License DLC:
+1. Set up an FTP server on your PS4. This server needs to be capable of decrypting files, otherwise the files you dump will not work for emulation.
+    - For convenience, we recommend jailbreaking your PS4 with GoldHEN. GoldHEN comes with an FTP server that works for these steps.
+    - Some FTP payloads support a DECRYPT command you can send to enable decryption. You can use this with payloads like [ps4-tp](https://github.com/hippie68/ps4-ftp) if GoldHEN is not an option.
+2. Open an FTP client on your computer (like FileZilla).
+3. Enter the IP Address and FTP server port into your FTP client.
+4. Once connected, navigate to ``user/home/<id>/license`` on your PS4, and copy all the files you see into a folder on your device.
+5. Once they're dumped you can place them in the shadPS4 ``licenses`` folder.
+- You can find this folder by right clicking on a game, choosing `Open Folder -> Open Log Folder`, and backing out to the parent folder. There you should see the ``licenses`` folder.
 ---
 
 ## 4. Dumping firmware modules
@@ -134,7 +147,7 @@ To dump your firmware modules:
 3. Enter the IP Address and FTP server port into your FTP client.
 4. Once connected, navigate to ``/system/common/lib/`` on your PS4, and copy all the files you see into a folder on your device.
 5. Once they're dumped you can place them in the shadPS4 ``sys_modules`` folder.
-   - You can find this folder by right clicking on a game, choosing `Open Folder -> Open Log Folder`, and backing out to the previous folder. There you should see the ``sys_modules`` folder.
+   - You can find this folder by right clicking on a game, choosing `Open Folder -> Open Log Folder`, and backing out to the parent folder. There you should see the ``sys_modules`` folder.
 
 </div>
 
