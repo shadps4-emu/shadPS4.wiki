@@ -125,6 +125,10 @@ Separate download DLC:
     - For SDL users, you'll need to manually add an additional content path to the "addon_install_dir" setting in your `config.json` file.
 2. Create a folder in your additional content directory, and give it the same name as your game folder from before.
 3. Copy your dumped DLCs to the folder you created.
+    - If dumping tools struggle to recognise your DLC, you should be able to get them to load using 
+[this GoldHEN plugin](https://github.com/user-attachments/files/32876189/mount_all_dlc.zip) before trying to dump them.
+    - Credits to [squidbus](https://github.com/squidbus) for creating this tool.
+    - GoldHEN plugins can be installed by following their official instructions at https://github.com/GoldHEN/GoldHEN_Plugins_Repository.
 4. Once finished, your installed DLC should appear ingame.
 
 License DLC:
