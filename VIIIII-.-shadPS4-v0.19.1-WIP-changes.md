@@ -1,15 +1,17 @@
-Last updated 2026-10-04
+Last updated 2026-10-07
 
 ## Core
 * cpu_patches: Apply comprehensive SSE4a CPU patches on macOS 
 * Shutdown NpHandler before restarting
 * cpu_patches: Enable static patching on Linux
+* cpu_patches: Patch (V)RCPPS and (V)RSQRTPS on Intel
 
 ## Libraries
 * kernel/time: Implement monotonic real-time network clock
 * Camera code cleanup and fixes
 * ajm: Fix MP3 parser OOB and support Xing/VBRI headers 
 * sysmodule : Fixed incorrect validateModuleId return.
+* Major Net rework. sceNet library has been rewritten with P2P support
 
 ## Video Core
 * Renderer optimizations pt2 (texture cache edition) 
@@ -24,12 +26,14 @@ Last updated 2026-10-04
 * liverpool: free the frames of nested indirect buffer tasks
 * texture_cache: initialize added depth-overlap subresources
 * video_core: Emulate zero/one MIN/MAX blend factors
+* vk_rasterizer: Apply pending fast clears on FMASK decompress
 
 ## Shader Recompiler
 * shader_recompiler: Improve NaN handling
 * translate: Apply unbiasing to all instance id uses
 * Enable early fragment testing when configured
 * Allow step rates with base instance
+* Preserve EXEC scope after empty branch
 
 ## UI
 * Big picture: recursive folder scanning
