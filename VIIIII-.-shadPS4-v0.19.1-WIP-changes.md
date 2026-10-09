@@ -5,6 +5,8 @@ Last updated 2026-10-07
 * Shutdown NpHandler before restarting
 * cpu_patches: Enable static patching on Linux
 * cpu_patches: Patch (V)RCPPS and (V)RSQRTPS on Intel
+* Speed up game ID resolution
+* Anchor the FPS counter at startup and refactor counter movement check
 
 ## Libraries
 * kernel/time: Implement monotonic real-time network clock
@@ -27,6 +29,8 @@ Last updated 2026-10-07
 * texture_cache: initialize added depth-overlap subresources
 * video_core: Emulate zero/one MIN/MAX blend factors
 * vk_rasterizer: Apply pending fast clears on FMASK decompress
+* Link the stencil plane of DepthStencilCopy destinations
+* allow buffer copies between different layer counts
 
 ## Shader Recompiler
 * shader_recompiler: Improve NaN handling
@@ -34,6 +38,7 @@ Last updated 2026-10-07
 * Enable early fragment testing when configured
 * Allow step rates with base instance
 * Preserve EXEC scope after empty branch
+* Add subgroup barriers for shared memory dependencies 
 
 ## UI
 * Big picture: recursive folder scanning
