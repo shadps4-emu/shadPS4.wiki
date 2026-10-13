@@ -1,4 +1,4 @@
-Last updated 2026-10-09
+Last updated 2026-10-12
 
 ## Core
 * cpu_patches: Apply comprehensive SSE4a CPU patches on macOS 
@@ -11,6 +11,8 @@ Last updated 2026-10-09
 * kernel: Implement POSIX file attribute and sync APIs
 * file_sys: Normalize guest paths and fix mount matching
 * Do not expand host mmap range during POSIX AddressSpace::Unmap
+* Advance the source pointer for each backing run in TryWriteBacking
+* Removed the signaling_info setting as it is no longer in use. 
 
 ## Libraries
 * kernel/time: Implement monotonic real-time network clock
@@ -19,6 +21,16 @@ Last updated 2026-10-09
 * sysmodule : Fixed incorrect validateModuleId return.
 * Major Net rework. sceNet library has been rewritten with P2P support
 * gnmdriver: Implement sceGnmSetGsRingSizes and sceGnmSetupMipStatsReport
+* http: Redact credential headers in logs 
+* http: Honor disable_https in HTTPS transport and private options 
+* Implement private pthread barriers
+* Implement POSIX thread context, naming, file and process APIs 
+* Fixes 33ms analog smoothing being accidentally applied to controller analog stick and triggers input
+* signaling-fix: always answer the offer 
+* Implement sceGnmRequestFlipAndSubmitDone and sceGnmDrawIndirectCountMulti 
+* Implement sceGnmComputeWaitSemaphore 
+* signindialog: basic error returns 
+* Added matching delay
 
 ## Video Core
 * Renderer optimizations pt2 (texture cache edition) 
@@ -38,6 +50,7 @@ Last updated 2026-10-09
 * allow buffer copies between different layer counts
 * tile: Expand table to 2048x2048 images
 * renderer_vulkan: Bind a null index buffer instead of requiring maintenance6
+* Read CMask metadata
 
 ## Shader Recompiler
 * shader_recompiler: Improve NaN handling
@@ -46,7 +59,13 @@ Last updated 2026-10-09
 * Allow step rates with base instance
 * Preserve EXEC scope after empty branch
 * Add subgroup barriers for shared memory dependencies 
+* Implement proper clamping and handling for V_RCP_CLAMP_F32, V_RSQ_CLAMP_F32, V_RSQ_LEGACY_F32, V_LOG_CLAMP_F32
+* Detect fp64 usage from instruction types
+* Implement IMAGE_GATHER4_C_L
+* Unbias vertex and instance ids in every indirect draw
+* Handle another sharp patching pattern 
 
 ## UI
 * Big picture: recursive folder scanning
 * don't depend on console language always load cjk font 
+* Added new shadnet notifications 
