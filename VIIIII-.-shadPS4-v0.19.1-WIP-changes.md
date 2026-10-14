@@ -1,4 +1,4 @@
-Last updated 2026-10-13
+Last updated 2026-10-14
 
 ## Core
 * cpu_patches: Apply comprehensive SSE4a CPU patches on macOS 
@@ -13,6 +13,7 @@ Last updated 2026-10-13
 * Do not expand host mmap range during POSIX AddressSpace::Unmap
 * Advance the source pointer for each backing run in TryWriteBacking
 * Removed the signaling_info setting as it is no longer in use. 
+* log SIGABRT signals on POSIX
 
 ## Libraries
 * kernel/time: Implement monotonic real-time network clock
