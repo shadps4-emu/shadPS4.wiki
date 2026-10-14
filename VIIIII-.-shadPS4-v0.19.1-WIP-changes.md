@@ -1,4 +1,4 @@
-Last updated 2026-10-12
+Last updated 2026-10-13
 
 ## Core
 * cpu_patches: Apply comprehensive SSE4a CPU patches on macOS 
@@ -51,6 +51,7 @@ Last updated 2026-10-12
 * tile: Expand table to 2048x2048 images
 * renderer_vulkan: Bind a null index buffer instead of requiring maintenance6
 * Read CMask metadata
+* Handle null index base address in BindIndexBuffer
 
 ## Shader Recompiler
 * shader_recompiler: Improve NaN handling
