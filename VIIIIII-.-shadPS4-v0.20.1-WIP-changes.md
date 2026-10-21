@@ -1,8 +1,12 @@
-Last Updated 2026-10-19
+Last Updated 2026-10-20
 
 ## Core
 * Properly check where an input came from for digital->analog input smoothing
 * cpu_patches: Work around Rosetta 2 mistranslating negated scalar compares 
+* file_sys: Report stable file identities in stat and fstat 
+* Allow file type identification for '/addcont' path
+* emulator: stop clearing temporary data on boot 
+* Add PT_SCE_MODULE_PARAM case
 
 ## Libraries
 * kernel: Implement I/O event queue APIs with Core::Net integration
@@ -21,6 +25,13 @@ Last Updated 2026-10-19
 * Ajm: Auto-detect and safely parse RIFF headers for ATRAC9 
 * libSceVoice: stub a disconnected microphone to fix BO2 and BO3 hangs
 * net: report recv_queue_length in sceNetGetSockInfo 
+* kernel: Register missing filesystem symbols and fix /dev/null device
+* kernel: return ENOENT from mkdir when the parent does not exist
+* kernel: return EBADF when writing to a file opened read-only
+* kernel: return EINVAL from ftruncate for bad lengths and read-only fds
+* kernel: return ENOENT from unlink when the file does not exist
+* pad: Implement scePadReadExt and scePadReadStateExt 
+* gnmdriver: Fix remapped compute queues starting at a stale ring offset 
 
 ## Video Core
 * Garbage Collector part 2
@@ -28,6 +39,8 @@ Last Updated 2026-10-19
 * Support stencil-only depth targets and decouple stencil sizing
 * Fix CE/DE counter synchronization in PM4 packets 
 * texture_cache: keep subresource data when its parent image is first created
+* texture_cache: don't copy stale CPU-dirty image contents in ExpandImage
+* Fix global CE task scheduling 
 
 ## Shader Recompiler 
 * Emit undefined 64-bit integers
@@ -35,3 +48,6 @@ Last Updated 2026-10-19
 * Stabilize phi deduplication order 
 * Account for singleton dimensions in LDS barrier analysis 
 * Exclude GetUserData from Phi folding 
+* Accept S_SLEEP as a scheduling hint 
+* Handle buffer cache invalidation instructions
+* Add fast_shader_math setting to relax float rules
