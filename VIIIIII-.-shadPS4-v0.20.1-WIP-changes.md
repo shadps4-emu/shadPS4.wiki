@@ -1,4 +1,4 @@
-Last Updated 2026-10-20
+Last Updated 2026-10-23
 
 ## Core
 * Properly check where an input came from for digital->analog input smoothing
@@ -7,6 +7,9 @@ Last Updated 2026-10-20
 * Allow file type identification for '/addcont' path
 * emulator: stop clearing temporary data on boot 
 * Add PT_SCE_MODULE_PARAM case
+* cpu_patches: Fix JIT patching at addresses outside any module
+* core: Fix MemoryManager::Free unmapping past the released rang
+* file_sys: don't abort when a guest path goes through a regular file
 
 ## Libraries
 * kernel: Implement I/O event queue APIs with Core::Net integration
@@ -32,6 +35,14 @@ Last Updated 2026-10-20
 * kernel: return ENOENT from unlink when the file does not exist
 * pad: Implement scePadReadExt and scePadReadStateExt 
 * gnmdriver: Fix remapped compute queues starting at a stale ring offset 
+* app_content: Load additional content from linked services (SERVICE_ID_ADDCONT_ADD_n) 
+* app_content: Populate add-on entitlement keys
+* app_content: Fix entitlement keys and service labels 
+* playgo: Fix language mask UB and default install speed 
+* kernel: Fix self-rename deletion and host path tracking in posix_rename 
+* music: Implement sceMusicPlayerServiceSetUsbStorageDeviceInfo
+* kernel: Implement posix_flock and sceKernelFlock 
+* audio3d: Fix swapped attribute ids 
 
 ## Video Core
 * Garbage Collector part 2
@@ -41,6 +52,7 @@ Last Updated 2026-10-20
 * texture_cache: keep subresource data when its parent image is first created
 * texture_cache: don't copy stale CPU-dirty image contents in ExpandImage
 * Fix global CE task scheduling 
+* texture_cache: Drop GPU-modified images whose untracked edges the guest overwrote
 
 ## Shader Recompiler 
 * Emit undefined 64-bit integers
@@ -51,3 +63,5 @@ Last Updated 2026-10-20
 * Accept S_SLEEP as a scheduling hint 
 * Handle buffer cache invalidation instructions
 * Add fast_shader_math setting to relax float rules
+* info.has_derivatives.Assign now also checks for MimgModifier::CoarseDerivative
+* Handle HW_ID.SE_ID reads 
