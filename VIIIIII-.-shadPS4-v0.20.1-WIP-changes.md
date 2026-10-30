@@ -1,4 +1,4 @@
-Last Updated 2026-10-23
+Last Updated 2026-10-28
 
 ## Core
 * Properly check where an input came from for digital->analog input smoothing
@@ -10,6 +10,15 @@ Last Updated 2026-10-23
 * cpu_patches: Fix JIT patching at addresses outside any module
 * core: Fix MemoryManager::Free unmapping past the released rang
 * file_sys: don't abort when a guest path goes through a regular file
+* use VMA pointers instead of copies in TryWriteBacking 
+* cpu_patches: Workaround Rosetta 2 crash on VMASKMOVPS/PD
+* Handle ELF metadata and toolchain comments program headers
+* common: reuse one high-resolution waitable timer per thread in AccurateSleep
+* Don't abort when optional ELF metadata segments can't be read
+* cpu_patches: Fix register clobbering in Rosetta 2 VMASKMOV workaround 
+* renderdoc: Add library name for macOS
+* renderdoc: Add alternate path for macOS 
+
 
 ## Libraries
 * kernel: Implement I/O event queue APIs with Core::Net integration
@@ -43,6 +52,19 @@ Last Updated 2026-10-23
 * music: Implement sceMusicPlayerServiceSetUsbStorageDeviceInfo
 * kernel: Implement posix_flock and sceKernelFlock 
 * audio3d: Fix swapped attribute ids 
+* audio3d: Fix swapped attribute ids (OpenAL) 
+* kernel: Improve Neo mode handling and implement missing APIs 
+* kernel: return ENOENT from open(O_CREAT) when the parent does not exist
+* videodec: libSceVdecCore HLE and VideoCore server interface callbacks
+* np_trophy: Fix platinum trophy never unlocking 
+* threads: fix stack base value in windows
+* share_play: Implement sceSharePlayGetCurrentConnectionInfoA
+* net: answer PS4 device discovery on UDP 987 
+* np_score : fixed a few inaccurancy returns and data transfers 
+* kernel: Fix filesystem validation and posix_select
+* pad: report the DualShock 4 touchpad height (942) instead of 950 
+* kernel: return ENOTDIR from mkdir when the parent is a file
+* save_data: deliver backup completion callbacks
 
 ## Video Core
 * Garbage Collector part 2
@@ -53,6 +75,16 @@ Last Updated 2026-10-23
 * texture_cache: don't copy stale CPU-dirty image contents in ExpandImage
 * Fix global CE task scheduling 
 * texture_cache: Drop GPU-modified images whose untracked edges the guest overwrote
+* video_core: Handle PM4 IT_GET_LOD_STATS packet 
+* video_core: reset hash on image refresh
+* video_core: Fix Ubscaled number format name 
+* vk_instance: Support RenderDoc on drivers without capture replay
+* liverpool: Follow chained indirect buffers without returning 
+* liverpool: Advance past a packet by the size read before running it
+* video_core: Compare subresource extents per dimension
+* vk_rasterizer: Bound the render area of passes without attachments by the scissors
+* video_core: Handle PM4 Type 2 and Rewind packets in Constant Engine
+* video_core: Implement PM4 streamout buffer updates
 
 ## Shader Recompiler 
 * Emit undefined 64-bit integers
@@ -65,3 +97,4 @@ Last Updated 2026-10-23
 * Add fast_shader_math setting to relax float rules
 * info.has_derivatives.Assign now also checks for MimgModifier::CoarseDerivative
 * Handle HW_ID.SE_ID reads 
+* Support GsOp::EmitCut in S_SENDMSG
