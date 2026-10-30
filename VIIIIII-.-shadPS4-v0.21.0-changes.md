@@ -1,5 +1,3 @@
-Last Updated 2026-10-28
-
 ## Core
 * Properly check where an input came from for digital->analog input smoothing
 * cpu_patches: Work around Rosetta 2 mistranslating negated scalar compares 
@@ -18,7 +16,9 @@ Last Updated 2026-10-28
 * cpu_patches: Fix register clobbering in Rosetta 2 VMASKMOV workaround 
 * renderdoc: Add library name for macOS
 * renderdoc: Add alternate path for macOS 
-
+* lru_cache: Fix early stop in ForEachItemBelow 
+* Avoid deadlock when Shutdown is re-entered on the same thread
+* Check if elf info is initialized when shutting down
 
 ## Libraries
 * kernel: Implement I/O event queue APIs with Core::Net integration
@@ -65,6 +65,8 @@ Last Updated 2026-10-28
 * pad: report the DualShock 4 touchpad height (942) instead of 950 
 * kernel: return ENOTDIR from mkdir when the parent is a file
 * save_data: deliver backup completion callbacks
+* fiber: Relocate fiber stacks away from GPU tracked heap on Windows 
+* np_score : improved score data transfer, comparable dates and improved friends ranking 
 
 ## Video Core
 * Garbage Collector part 2
