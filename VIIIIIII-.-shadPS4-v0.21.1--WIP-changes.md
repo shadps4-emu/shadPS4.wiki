@@ -1,11 +1,16 @@
-Up to 2026-11-06
+Up to 2026-11-15
 
 ## Core
 * file_sys: Invalidate VFS cache and stream getdents
 * file_sys: Keep mounts sorted for longest-prefix matching
 * Make guest app initialization happen on a separate thread instead of blocking the main one
 * file_format: Return false on empty files instead of asserting
-
+* file_sys: Fix path length limits and POSIX errno 
+* file_sys: Implement openat, creat, pipe and fpathconf/fstatfs 
+* file_sys: Make descriptor replacement in dup2 atomic
+* file_sys: let reads continue after EOF once the file grows 
+* cpu_patches: Scale guest TSC and patch inline RDTSC
+* core: Fix CarvePhysArea assertion on fragmented mappings
 ## Libraries
 
 * kernel: Fix POSIX access, stat and chmod semantics
@@ -26,6 +31,18 @@ Up to 2026-11-06
 * netctl: Implement unregister callbacks and filter redundant state events 
 * ajm: Recreate the MP3 parser when resetting a decoder 
 * Gamecustomdata dialog lib 
+* libc_internal: Implement HLE mspace functions and __cxa_guard_* 
+* save_data: Properly handle EVENT_BUSY in sceSaveDataGetEventResult 
+* sceScore : ranking not found fix
+* kernel: keep the access mode and O_APPEND when opening with O_TRUNC
+* kernel: keep flock locks until the last descriptor is closed
+* sceMatching : pause callbacks until function returns
+* implementation of webapi2 pushevents
+* np_web_api2: Fix missing unlock in DeletePushEventHandle
+* Fix directory stat dates 
+* kernel: Ensure flock cleanup occurs on the last descriptor close 
+* np_entitlement: Implement libSceNpEntitlementAccess
+* fixed sceNpMatching2GetRoomMemberDataInternal 
 
 ## Video Core
 * texture_cache: clamp mip levels to the full mip chain
@@ -44,3 +61,12 @@ Up to 2026-11-06
 * Correct upper-word indices in FindILsb64 
 * Implement DS_MIN_F32 and DS_MAX_F32
 * Add IR opcodes and deferred lowering for V_MOVREL
+* Implement DB_ALPHA_TO_MASK and PA_SC_AA_MASK
+* generalize append/mbcnt pattern 
+* refactor shared memory into segments
+* f32 minmax fallback and refactors
+* vop3 format for V_CVT_F32_UBYTE's 
+* implement V_LSHR_B64 
+* Implement S_BFM_B64 
+
+
